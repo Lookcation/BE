@@ -1,0 +1,2 @@
+-- Initial migration: the project currently has no entity tables.
+-- Add future schema changes in new migrations, starting with V2.
